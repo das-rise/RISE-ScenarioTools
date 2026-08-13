@@ -24,7 +24,12 @@ sensor data conversion, and video annotation.
 | Tool | Summary |
 |---|---|
 | [SAVANT](tools/savant.md) | Semi-automated toolkit for annotating, correcting, and managing aerial traffic video datasets. |
-| [dataprov](tools/dataprov.md) | A lightweight Python library for tracking data provenance through processing pipelines (W3C PROV). |
+
+## Cross-cutting utilities
+
+| Tool | Summary |
+|---|---|
+| [dataprov](tools/dataprov.md) | A data provenance tracking library, used to record lineage across pipelines built with the tools above. |
 
 ## Coming soon
 

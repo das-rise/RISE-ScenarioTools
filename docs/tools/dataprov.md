@@ -7,6 +7,11 @@ A lightweight Python library for tracking data provenance through processing pip
 - **Language:** Python 3.10+
 - **Package:** [pypi.org/project/dataprov](https://pypi.org/project/dataprov/)
 
+!!! note "Cross-cutting utility"
+    Unlike the other tools on this site, dataprov isn't itself a scenario-testing tool — it's the
+    provenance layer used across pipelines *built with* those tools, to record how raw data (e.g. aerial
+    video, imagery, annotations) was transformed into the final datasets and scenarios.
+
 ## Summary
 
 Records tool executions, file transformations, and lineage from raw data to final outputs using the
