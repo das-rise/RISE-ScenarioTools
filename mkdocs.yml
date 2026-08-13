@@ -1,0 +1,44 @@
+site_name: RISE Scenario Tools
+site_description: Overview of tools by RISE related to scenario-based testing
+site_url: https://das-rise.github.io/RISE-ScenarioTools/
+repo_name: das-rise/RISE-ScenarioTools
+repo_url: https://github.com/das-rise/RISE-ScenarioTools
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Tools:
+      - ORBIT: tools/orbit.md
+      - open-road-editor: tools/open-road-editor.md
+      - openscenario-rs: tools/openscenario-rs.md
+      - Scenario-Weaver: tools/scenario-weaver.md
+      - COSMO: tools/cosmo.md
+      - SAVANT: tools/savant.md
+      - dataprov: tools/dataprov.md
+      - TRACE (coming soon): tools/trace.md
