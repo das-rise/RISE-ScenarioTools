@@ -38,6 +38,7 @@ nav:
       - open-road-editor: tools/open-road-editor.md
       - openscenario-rs: tools/openscenario-rs.md
       - Scenario-Weaver: tools/scenario-weaver.md
+      - RiRun: tools/rirun.md
       - COSMO: tools/cosmo.md
       - SAVANT: tools/savant.md
       - dataprov: tools/dataprov.md

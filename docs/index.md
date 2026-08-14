@@ -1,6 +1,6 @@
 # RISE Scenario Tools
 
-An overview of open-source tools developed by **RISE Research Institutes of Sweden** (and partners) for
+An overview of open-source tools developed by **RISE Research Institutes of Sweden** for
 scenario-based testing of automated driving systems — covering road-network authoring, scenario generation,
 sensor data conversion, and video annotation.
 
@@ -17,25 +17,28 @@ sensor data conversion, and video annotation.
 |---|---|
 | [openscenario-rs](tools/openscenario-rs.md) | A Rust library for parsing, validating, and manipulating ASAM OpenSCENARIO files. |
 | [Scenario-Weaver](tools/scenario-weaver.md) | Generates diverse, safety-critical OpenSCENARIO test scenarios from YAML specs using a Z3 SMT solver. |
-| [COSMO](tools/cosmo.md) | Converts ASAM OpenLABEL annotations (optionally with an OpenDRIVE map) into Omega-Prime CSV or OSI/MCAP ground truth. |
+| [TRACE](tools/trace.md) | A scenario rule editor, currently under development. Will be released open source at a later date. |
+
+## Simulation
+
+| Tool | Summary |
+|---|---|
+| [RiRun](tools/rirun.md) | Creates parametrizable Carla simulation scenarios from real-world trajectory data, with PCLA driving agents and OSI/Omega-Prime export. |
 
 ## Data collection & annotation
 
 | Tool | Summary |
 |---|---|
 | [SAVANT](tools/savant.md) | Semi-automated toolkit for annotating, correcting, and managing aerial traffic video datasets. |
+| [COSMO](tools/cosmo.md) | Converts ASAM OpenLABEL annotations (optionally with an OpenDRIVE map) into Omega-Prime CSV or OSI/MCAP ground truth. |
+
+
 
 ## Cross-cutting utilities
 
 | Tool | Summary |
 |---|---|
 | [dataprov](tools/dataprov.md) | A data provenance tracking library, used to record lineage across pipelines built with the tools above. |
-
-## Coming soon
-
-| Tool | Summary |
-|---|---|
-| [TRACE](tools/trace.md) | A scenario rule editor, currently under development. Will be released open source at a later date. |
 
 ---
 
