@@ -31,6 +31,7 @@ sensor data conversion, and video annotation.
 |---|---|
 | [SAVANT](tools/savant.md) | Semi-automated toolkit for annotating, correcting, and managing aerial traffic video datasets. |
 | [COSMO](tools/cosmo.md) | Converts ASAM OpenLABEL annotations (optionally with an OpenDRIVE map) into Omega-Prime CSV or OSI/MCAP ground truth. |
+| [data-metrics](tools/data-metrics.md) | Quality metrics for video and Omega-Prime datasets, dataset-level summaries, and traffic density/flow/LOS analysis. |
 
 
 

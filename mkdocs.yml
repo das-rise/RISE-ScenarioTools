@@ -41,5 +41,6 @@ nav:
       - RiRun: tools/rirun.md
       - COSMO: tools/cosmo.md
       - SAVANT: tools/savant.md
+      - data-metrics: tools/data-metrics.md
       - dataprov: tools/dataprov.md
       - TRACE (coming soon): tools/trace.md
